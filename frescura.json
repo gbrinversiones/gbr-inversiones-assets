@@ -1,65 +1,65 @@
 {
- "generado": "2026-12-01T16:09:48.175718+00:00",
+ "generado": "2026-12-01T16:36:59.326140+00:00",
  "archivos": {
   "mercado_hoy": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:09:25.766727+00:00",
+   "generado": "2026-12-01T16:36:33.178542+00:00",
    "edad_min": 0.4,
    "umbral_min": 90,
    "estado": "ok"
   },
   "ons": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:02:04.405004+00:00",
-   "edad_min": 7.7,
+   "generado": "2026-12-01T16:32:25.267565+00:00",
+   "edad_min": 4.6,
    "umbral_min": 90,
    "estado": "ok"
   },
   "bonos": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:01:11.830172+00:00",
-   "edad_min": 8.6,
+   "generado": "2026-12-01T16:31:17.590651+00:00",
+   "edad_min": 5.7,
    "umbral_min": 90,
    "estado": "ok"
   },
   "lecaps": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:02:23.895951+00:00",
-   "edad_min": 7.4,
+   "generado": "2026-12-01T16:32:45.927515+00:00",
+   "edad_min": 4.2,
    "umbral_min": 90,
    "estado": "ok"
   },
   "cer": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:02:30.198522+00:00",
-   "edad_min": 7.3,
+   "generado": "2026-12-01T16:32:52.081493+00:00",
+   "edad_min": 4.1,
    "umbral_min": 90,
    "estado": "ok"
   },
   "bopreal": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:02:47.881727+00:00",
-   "edad_min": 7.0,
+   "generado": "2026-12-01T16:33:08.448043+00:00",
+   "edad_min": 3.8,
    "umbral_min": 90,
    "estado": "ok"
   },
   "tasa_variable": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:02:50.651257+00:00",
-   "edad_min": 7.0,
+   "generado": "2026-12-01T16:33:11.885084+00:00",
+   "edad_min": 3.8,
    "umbral_min": 90,
    "estado": "ok"
   },
   "cronograma": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:09:40.338666+00:00",
+   "generado": "2026-12-01T16:36:53.042621+00:00",
    "edad_min": 0.1,
    "umbral_min": 90,
    "estado": "ok"
   },
   "calendario": {
    "tipo": "intradia",
-   "generado": "2026-12-01T16:09:42.513295+00:00",
+   "generado": "2026-12-01T16:36:55.173379+00:00",
    "edad_min": 0.1,
    "umbral_min": 90,
    "estado": "ok"
@@ -67,88 +67,88 @@
   "rf_kb": {
    "tipo": "diario",
    "generado": "2026-12-01T13:54:35.015622+00:00",
-   "edad_min": 135.2,
+   "edad_min": 162.4,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "rf_terminos": {
    "tipo": "diario",
    "generado": "2026-12-01T14:00:52.887418+00:00",
-   "edad_min": 128.9,
+   "edad_min": 156.1,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "ons_byma": {
    "tipo": "diario",
    "generado": "2026-12-01T13:59:23.721182+00:00",
-   "edad_min": 130.4,
+   "edad_min": 157.6,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "bonos_byma": {
    "tipo": "diario",
    "generado": "2026-12-01T13:59:23.721182+00:00",
-   "edad_min": 130.4,
+   "edad_min": 157.6,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "ars_byma": {
    "tipo": "diario",
    "generado": "2026-12-01T13:59:23.721182+00:00",
-   "edad_min": 130.4,
+   "edad_min": 157.6,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "validacion_byma": {
    "tipo": "diario",
    "generado": "2026-12-01T13:59:48.530960+00:00",
-   "edad_min": 130.0,
+   "edad_min": 157.2,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "rf_vigilante": {
    "tipo": "diario",
    "generado": "2026-12-01T04:17:16.530724+00:00",
-   "edad_min": 712.5,
+   "edad_min": 739.7,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "sp500": {
    "tipo": "serie",
-   "generado": "2026-12-01T16:02:35.699766+00:00",
-   "edad_min": 7.2,
+   "generado": "2026-12-01T16:32:56.965643+00:00",
+   "edad_min": 4.0,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-12-01"
   },
   "merval_usd": {
    "tipo": "serie",
-   "generado": "2026-12-01T16:09:33.210376+00:00",
-   "edad_min": 0.2,
+   "generado": "2026-12-01T16:36:40.914966+00:00",
+   "edad_min": 0.3,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-12-01"
   },
   "riesgo_pais": {
    "tipo": "serie",
-   "generado": "2026-12-01T16:02:43.597566+00:00",
-   "edad_min": 7.1,
+   "generado": "2026-12-01T16:33:03.779350+00:00",
+   "edad_min": 3.9,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-12-01"
   },
   "reservas_bcra": {
    "tipo": "serie",
-   "generado": "2026-12-01T16:02:40.990416+00:00",
-   "edad_min": 7.1,
+   "generado": "2026-12-01T16:33:01.056098+00:00",
+   "edad_min": 4.0,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-11-26"
   },
   "series_ars": {
    "tipo": "serie",
-   "generado": "2026-12-01T16:09:44.733392+00:00",
-   "edad_min": 0.1,
+   "generado": "2026-12-01T16:36:56.606463+00:00",
+   "edad_min": 0.0,
    "umbral_min": 7200,
    "estado": "ok"
   }
