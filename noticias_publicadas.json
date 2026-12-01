@@ -1,46 +1,4 @@
 {
- "2026-11-18": [
-  {
-   "titulo": "Caen los bonos: el mercado ve menos chances de reelección de Milei y aumenta la expectativa de default",
-   "link": "https://www.cronista.com/finanzas-mercados/caen-los-bonos-bajan-las-chances-de-reeleccion-de-milei-y-aumenta-la-expectativa-de-default/"
-  },
-  {
-   "titulo": "Canje de deuda: Economía logró postergar pagos por $4,4 billones y alivió los vencimientos de fin de mes",
-   "link": "https://www.ambito.com/finanzas/canje-deuda-economia-logro-postergar-pagos-44-billones-y-alivio-los-vencimientos-fin-mes-n6346380"
-  },
-  {
-   "titulo": "Los futuros de Wall Street adelantan un rebote luego de que los buenos resultados de Nvidia calmaran al mercado",
-   "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-adelantan-un-rebote-luego-que-los-buenos-resultados-nvidia-calmaran-al-mercado-n6346491"
-  },
-  {
-   "titulo": "La empresa Nvidia suspendió los envíos a China de chips Hopper para inteligencia artificial",
-   "link": "https://www.infobae.com/america/mundo/2026/11/18/la-empresa-nvidia-suspendio-los-envios-a-china-de-chips-hopper-para-inteligencia-artificial/"
-  },
-  {
-   "titulo": "El vice del BCRA cruzó a los que piden un “plan platita”: “Es muy peligroso aflojar la política monetaria para aumentar la actividad”",
-   "link": "https://www.infobae.com/economia/2026/11/17/el-vice-del-bcra-cruzo-a-los-que-piden-un-plan-platita-es-muy-peligroso-aflojar-la-politica-monetaria-para-aumentar-la-actividad/"
-  },
-  {
-   "titulo": "La inflación mayorista se desaceleró al 1,6% en octubre tras el freno del aumento del petróleo",
-   "link": "https://www.ambito.com/economia/la-inflacion-mayorista-se-desacelero-al-16-octubre-el-freno-del-aumento-del-petroleo-n6346291"
-  },
-  {
-   "titulo": "Día clave para la reforma del BCRA: qué cambia con el proyecto de Milei y cuál es el punto más tenso",
-   "link": "https://www.cronista.com/economia-politica/dia-clave-para-la-reforma-del-bcra-que-cambia-con-el-proyecto-de-milei-y-cual-es-el-punto-mas-tenso/"
-  },
-  {
-   "titulo": "BCRA y Malvinas: con cambios, el oficialismo avanza en dos proyectos emblema de Milei",
-   "link": "https://www.cronista.com/economia-politica/bcra-y-malvinas-con-cambios-el-oficialismo-avanza-en-dos-proyectos-emblema-de-milei/"
-  },
-  {
-   "titulo": "Pampa Energía creó una empresa de inteligencia artificial para entrar al negocio de los datacenters",
-   "link": "https://www.lanacion.com.ar/economia/pampa-energia-creo-una-empresa-de-inteligencia-artificial-para-entrar-al-negocio-de-los-datacenters-nid17112026/"
-  },
-  {
-   "titulo": "Cómo funcionó el amortiguador de precios de YPF durante la disparada del petróleo: los valores en el surtidor y el impacto en el bolsillo",
-   "link": "https://www.infobae.com/economia/2026/11/18/como-funciono-el-amortiguador-de-precios-de-ypf-durante-la-disparada-del-petroleo-los-valores-en-el-surtidor-y-el-impacto-en-el-bolsillo/"
-  }
- ],
  "2026-11-19": [
   {
    "titulo": "Los bonos en dólares rebotaron y el riesgo país perforó los 850 puntos, pero los ADRs se hundieron hasta 7%",
@@ -265,6 +223,48 @@
   {
    "titulo": "Deuda, socios y exportaciones: cómo YPF financia el salto petrolero de Vaca Muerta hacia Río Negro",
    "link": "https://eleconomista.com.ar/energia/deuda-socios-exportaciones-como-ypf-financia-salto-petrolero-vaca-muerta-rio-negro-n99948"
+  }
+ ],
+ "2026-12-01": [
+  {
+   "titulo": "Riesgo país al alza: la Argentina arranca diciembre con la deuda bajo presión y la incertidumbre electoral latente",
+   "link": "https://www.infobae.com/economia/2026/12/01/riesgo-pais-al-alza-la-argentina-arranca-diciembre-con-la-deuda-bajo-presion-y-la-incertidumbre-electoral-latente/"
+  },
+  {
+   "titulo": "Los mercados, divorciados: suben las acciones pero caen los bonos. ¿Qué pasa?",
+   "link": "https://www.cronista.com/finanzas-mercados/los-mercados-divorciados-suben-las-acciones-pero-caen-los-bonos-que-pasa/"
+  },
+  {
+   "titulo": "Wall Street cerró el mes en verde impulsado por el optimismo en torno a las acciones de IA",
+   "link": "https://www.ambito.com/finanzas/los-futuros-wall-street-adelantan-un-arranque-semana-al-alza-gracias-al-renovado-interes-nvidia-n6350657"
+  },
+  {
+   "titulo": "El oro sufrió su tercera baja mensual consecutiva por apuestas sobre las tasas de la Fed",
+   "link": "https://www.ambito.com/finanzas/el-oro-rebota-pero-se-encamina-su-tercera-baja-mensual-consecutiva-apuestas-las-tasas-la-fed-n6350782"
+  },
+  {
+   "titulo": "El BCRA aceleró las compras de dólares, pero cerró noviembre con el segundo peor saldo del año",
+   "link": "https://www.ambito.com/finanzas/el-bcra-acelero-las-compras-dolares-pero-cerro-noviembre-el-segundo-peor-saldo-del-ano-n6350957"
+  },
+  {
+   "titulo": "El dólar mayorista tocó los $1.610 y saltó 5% durante noviembre, la mayor suba desde junio",
+   "link": "https://www.ambito.com/finanzas/el-dolar-vuelve-estar-la-lupa-del-mercado-dos-semanas-subas-y-una-mayor-demanda-cobertura-n6350650"
+  },
+  {
+   "titulo": "La cobertura en dólares para el año electoral supera la de 2025, pero el BCRA retiene poder de fuego",
+   "link": "https://www.cronista.com/finanzas-mercados/la-cobertura-de-privados-con-bonos-dolar-linked-y-futuros-supera-a-la-previa-de-las-legislativas-de-2025/"
+  },
+  {
+   "titulo": "Tranquilidad en la Casa Rosada por una promesa de EEUU",
+   "link": "https://www.ambito.com/politica/tranquilidad-la-casa-rosada-una-promesa-estados-unidos-n6350572"
+  },
+  {
+   "titulo": "YPF busca ahora el mayor crédito de América Latina para mediados de 2027",
+   "link": "https://www.clarin.com/energia-y-mineria/ypf-busca-ahora-mayor-credito-america-latina-mediados-2027_0_bOmMWhKui5.html"
+  },
+  {
+   "titulo": "Argentina LNG: YPF y sus socios sellan megainversión para llevar el gas de Vaca Muerta al mundo",
+   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/argentina-lng-ypf-y-sus-socios-sellan-megainversion-para-llevar-el-gas-de-vaca-muerta-al-mundo/"
   }
  ]
 }
