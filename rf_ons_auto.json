@@ -3902,8 +3902,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-05",
-   "ultimo_intento": "2026-11-16",
-   "intentos": 2,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 3,
    "emisor": "PROFERTIL S.A.",
    "clase": "Clase II"
   },
@@ -3975,8 +3975,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-16",
-   "intentos": 2,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 3,
    "emisor": "YPF ENERGIA ELECTRICA S.A.",
    "clase": "Clase XXIV"
   },
@@ -4005,8 +4005,8 @@
     "cita_pagos no figura textualmente en el aviso"
    ],
    "desde": "2026-11-16",
-   "ultimo_intento": "2026-11-16",
-   "intentos": 1,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 2,
    "emisor": "MINERA EXAR S.A.",
    "clase": "Clase I"
   },
@@ -4025,8 +4025,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-17",
-   "ultimo_intento": "2026-11-17",
-   "intentos": 1,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 2,
    "emisor": "FUTUROS Y OPCIONES.COM S.A.",
    "clase": "Clase A - Serie IV"
   },
@@ -4043,11 +4043,11 @@
   },
   "TLCWO": {
    "motivos": [
-    "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
+    "cita_amortizacion no figura textualmente en el aviso"
    ],
    "desde": "2026-11-17",
-   "ultimo_intento": "2026-11-17",
-   "intentos": 1,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 2,
    "emisor": "TELECOM ARGENTINA S.A.",
    "clase": "Clase XXX"
   },
@@ -4100,7 +4100,17 @@
    "intentos": 1,
    "emisor": "EDESA S.A.",
    "clase": "Clase IV"
+  },
+  "VSCJO": {
+   "motivos": [
+    "tasa no fija (aviso: fija, BYMA: Cupon Cero): el motor no la proyecta"
+   ],
+   "desde": "2026-11-30",
+   "ultimo_intento": "2026-11-30",
+   "intentos": 1,
+   "emisor": "VISTA ENERGY ARGENTINA S.A.U.",
+   "clase": "Clase XVIII"
   }
  },
- "actualizado": "2026-11-27T13:49:09.221695+00:00"
+ "actualizado": "2026-12-01T04:19:44.077262+00:00"
 }
