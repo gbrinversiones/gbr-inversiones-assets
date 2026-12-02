@@ -3800,6 +3800,190 @@
    "vencimiento": "2027-06-13",
    "documento": "https://aif2.cnv.gov.ar/presentations/publicview/41fe8713-1675-4450-bd08-bd681acde734",
    "cargada": "2026-11-30"
+  },
+  "CS51O": {
+   "filas": [
+    {
+     "ticker": "CS51O",
+     "nombre": "CRESUD S.A.C.I.F.A. - Clase LI - Serie XXXV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 5.75,
+     "fecha_pago": "2026-01-20",
+     "pct_amortizacion": 0.0,
+     "fuente": "Fecha de emision (sin pago): ancla para el calculo del interes corrido -- AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/a569ca13-6c46-4be7-beee-eebc70d5c4b5 (2026-01-14); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "CS51O",
+     "nombre": "CRESUD S.A.C.I.F.A. - Clase LI - Serie XXXV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 5.75,
+     "fecha_pago": "2026-07-20",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/a569ca13-6c46-4be7-beee-eebc70d5c4b5 (2026-01-14); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "CS51O",
+     "nombre": "CRESUD S.A.C.I.F.A. - Clase LI - Serie XXXV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 5.75,
+     "fecha_pago": "2027-01-20",
+     "pct_amortizacion": 100.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/a569ca13-6c46-4be7-beee-eebc70d5c4b5 (2026-01-14); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    }
+   ],
+   "vencimiento": "2027-01-20",
+   "documento": "https://aif2.cnv.gov.ar/presentations/publicview/a569ca13-6c46-4be7-beee-eebc70d5c4b5",
+   "cargada": "2026-11-30"
+  },
+  "PZCGO": {
+   "filas": [
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2024-12-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "Fecha de emision (sin pago): ancla para el calculo del interes corrido -- AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2025-06-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2025-09-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2025-12-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2026-03-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2026-06-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2026-09-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2026-12-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2027-03-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2027-06-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2027-09-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2027-12-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2028-03-04",
+     "pct_amortizacion": 0.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    },
+    {
+     "ticker": "PZCGO",
+     "nombre": "PLAZA LOGISTICA S.R.L. - Clase XV - Dólares",
+     "ley": "N/D (ON corporativa)",
+     "moneda": "USD",
+     "tasa_interes_anual_%": 7.0,
+     "fecha_pago": "2028-06-04",
+     "pct_amortizacion": 100.0,
+     "fuente": "AUTOMATICO (alta_ons) - Aviso de Resultados CNV https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf (2024-12-03); citas textuales verificadas; cronograma, TIR, duration y paridad cruzados contra BYMA [cargada 2026-11-30]"
+    }
+   ],
+   "vencimiento": "2028-06-04",
+   "documento": "https://aif2.cnv.gov.ar/presentations/publicview/d52e3cf4-b95e-4df9-86ee-b9fde63f1dcf",
+   "cargada": "2026-11-30"
   }
  },
  "cuarentena": {
@@ -4171,16 +4355,6 @@
    "emisor": "TELECOM ARGENTINA S.A.",
    "clase": "Clase XXX"
   },
-  "CS51O": {
-   "motivos": [
-    "cita_pagos no figura textualmente en el aviso"
-   ],
-   "desde": "2026-11-17",
-   "ultimo_intento": "2026-11-17",
-   "intentos": 1,
-   "emisor": "CRESUD S.A.C.I.F.A.",
-   "clase": "Clase LI - Serie XXXV"
-  },
   "BY34O": {
    "motivos": [
     "las fechas de cupon futuras del aviso no coinciden con las de BYMA (solo aviso: ['2027-03-01', '2027-08-31', '2028-03-01'], solo BYMA: ['2027-02-28', '2027-08-28', '2028-02-28'])"
@@ -4206,8 +4380,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-18",
-   "ultimo_intento": "2026-11-18",
-   "intentos": 1,
+   "ultimo_intento": "2026-11-30",
+   "intentos": 2,
    "emisor": "EDESA S.A.",
    "clase": "Clase IV"
   },
@@ -4232,5 +4406,5 @@
    "clase": "Clase O"
   }
  },
- "actualizado": "2026-12-01T19:29:16.023116+00:00"
+ "actualizado": "2026-12-02T13:52:07.661152+00:00"
 }
