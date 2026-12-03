@@ -4142,8 +4142,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-04",
-   "ultimo_intento": "2026-11-25",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "OTAMERICA EBYTEM S.A.",
    "clase": "Serie VI"
   },
@@ -4152,8 +4152,8 @@
     "cita_pagos no figura textualmente en el aviso"
    ],
    "desde": "2026-11-04",
-   "ultimo_intento": "2026-11-24",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "VISTA ENERGY ARGENTINA S.A.U.",
    "clase": "Clase XXXII"
   },
@@ -4162,8 +4162,8 @@
     "cita_pagos no figura textualmente en el aviso"
    ],
    "desde": "2026-11-04",
-   "ultimo_intento": "2026-11-24",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "CRESUD S.A.C.I.F.A.",
    "clase": "Clase XLVIII - Serie XXXII"
   },
@@ -4212,11 +4212,12 @@
    "motivos": [
     "cita_pagos no figura textualmente en el aviso",
     "cita_amortizacion no figura textualmente en el aviso",
+    "el numero de la tasa no aparece en su cita",
     "las fechas de cupon futuras del aviso no coinciden con las de BYMA (solo aviso: ['2027-04-30', '2027-10-30'], solo BYMA: ['2027-07-30', '2028-01-30'])"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-24",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "CRESUD S.A.C.I.F.A.",
    "clase": "Clase LII - Serie XXXVI"
   },
@@ -4256,8 +4257,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-25",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "COMPAÑIA MEGA S.A.",
    "clase": "Clase I"
   },
@@ -4266,8 +4267,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-25",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-02",
+   "intentos": 4,
    "emisor": "BANCO DE VALORES S.A.",
    "clase": "Serie I"
   },
@@ -4406,5 +4407,5 @@
    "clase": "Clase O"
   }
  },
- "actualizado": "2026-12-02T13:52:07.661152+00:00"
+ "actualizado": "2026-12-03T13:53:47.208426+00:00"
 }
