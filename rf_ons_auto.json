@@ -4170,11 +4170,12 @@
   "SBC2O": {
    "motivos": [
     "cita_tasa no figura textualmente en el aviso",
+    "cita_vencimiento no figura textualmente en el aviso",
     "tasa del aviso 7.49 distinta de la de BYMA 74.9"
    ],
    "desde": "2026-11-04",
-   "ultimo_intento": "2026-11-26",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 4,
    "emisor": "SCANIA CREDIT ARGENTINA S.A.U.",
    "clase": "Clase II"
   },
@@ -4183,8 +4184,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-04",
-   "ultimo_intento": "2026-11-25",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 4,
    "emisor": "COMPAÑIA GENERAL DE COMBUSTIBLES S.A.",
    "clase": "Clase XXXVI"
   },
@@ -4227,8 +4228,8 @@
     "cita_amortizacion no figura textualmente en el aviso"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-26",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 4,
    "emisor": "YPF ENERGIA ELECTRICA S.A.",
    "clase": "Clase XX"
   },
@@ -4237,8 +4238,8 @@
     "cita_vencimiento no figura textualmente en el aviso"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-24",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 4,
    "emisor": "SCANIA CREDIT ARGENTINA S.A.U.",
    "clase": "Clase III"
   },
@@ -4247,8 +4248,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-25",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 4,
    "emisor": "ARCOR S.A.I.C.",
    "clase": "Clase V"
   },
@@ -4358,11 +4359,13 @@
   },
   "BY34O": {
    "motivos": [
+    "cita_tasa no figura textualmente en el aviso",
+    "el numero de la tasa no aparece en su cita",
     "las fechas de cupon futuras del aviso no coinciden con las de BYMA (solo aviso: ['2027-03-01', '2027-08-31', '2028-03-01'], solo BYMA: ['2027-02-28', '2027-08-28', '2028-02-28'])"
    ],
    "desde": "2026-11-17",
-   "ultimo_intento": "2026-11-26",
-   "intentos": 2,
+   "ultimo_intento": "2026-12-03",
+   "intentos": 3,
    "emisor": "BANCO DE GALICIA Y BUENOS AIRES S.A.",
    "clase": "Clase XXXIV"
   },
@@ -4407,5 +4410,5 @@
    "clase": "Clase O"
   }
  },
- "actualizado": "2026-12-03T13:53:47.208426+00:00"
+ "actualizado": "2026-12-04T13:47:03.110021+00:00"
 }
