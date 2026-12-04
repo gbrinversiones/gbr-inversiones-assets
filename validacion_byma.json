@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-03T16:10:17.238262+00:00",
- "fecha_datos_byma": "2026-12-02",
- "fecha_liquidacion": "2026-12-03",
+ "generado": "2026-12-04T13:57:18.983036+00:00",
+ "fecha_datos_byma": "2026-12-03",
+ "fecha_liquidacion": "2026-12-04",
  "tolerancias": {
   "tir_pp": 0.05,
   "dm_anios": 0.01,
@@ -10,22 +10,22 @@
   "par_pp": 0.05
  },
  "comparados": 110,
- "sin_cronograma_confirmado": 245,
+ "sin_cronograma_confirmado": 244,
  "max_diferencias": {
-  "tir_pp": 0.0547,
-  "dm_anios": 0.0064,
-  "ai": 0.0087,
-  "vt": 0.0087,
-  "par_pp": 0.0084
+  "tir_pp": 0.055,
+  "dm_anios": 0.0065,
+  "ai": 0.009,
+  "vt": 0.009,
+  "par_pp": 0.0087
  },
  "instrumentos_fuera_de_tolerancia": 1,
  "detalle_fuera": [
   {
    "ticker": "T641O",
    "campo": "tir_pp",
-   "repo": 3.88,
-   "byma": 3.9347,
-   "dif": -0.0547
+   "repo": 3.5246,
+   "byma": 3.5796,
+   "dif": -0.055
   }
  ],
  "estado": "ok",
