@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-07T13:57:37.622117+00:00",
- "fecha_datos_byma": "2026-12-04",
+ "generado": "2026-12-08T03:16:22.100519+00:00",
+ "fecha_datos_byma": "2026-12-07",
  "fecha_liquidacion": "2026-12-09",
  "tolerancias": {
   "tir_pp": 0.05,
@@ -9,438 +9,39 @@
   "vt": 0.01,
   "par_pp": 0.05
  },
- "comparados": 108,
- "sin_cronograma_confirmado": 240,
+ "comparados": 109,
+ "sin_cronograma_confirmado": 239,
  "max_diferencias": {
-  "tir_pp": 9.1324,
-  "dm_anios": 0.042,
-  "ai": 2.3222,
-  "vt": 2.3222,
-  "par_pp": 2.3073
+  "tir_pp": 0.0563,
+  "dm_anios": 0.0064,
+  "ai": 0.0104,
+  "vt": 0.0104,
+  "par_pp": 0.0099
  },
- "instrumentos_fuera_de_tolerancia": 106,
+ "instrumentos_fuera_de_tolerancia": 2,
  "detalle_fuera": [
   {
-   "ticker": "AFCOO",
+   "ticker": "T641O",
    "campo": "tir_pp",
-   "repo": 25.5655,
-   "byma": 25.3855,
-   "dif": 0.18
+   "repo": 2.2777,
+   "byma": 2.334,
+   "dif": -0.0563
   },
   {
-   "ticker": "AFCOO",
+   "ticker": "TTCDO",
    "campo": "ai",
-   "repo": 0.4375,
-   "byma": 0.4181,
-   "dif": 0.0194
+   "repo": 0.7625,
+   "byma": 0.7521,
+   "dif": 0.0104
   },
   {
-   "ticker": "AFCOO",
+   "ticker": "TTCDO",
    "campo": "vt",
-   "repo": 100.4375,
-   "byma": 100.4181,
-   "dif": 0.0194
-  },
-  {
-   "ticker": "ARC1O",
-   "campo": "par_pp",
-   "repo": 120.7235,
-   "byma": 120.78,
-   "dif": -0.0565
-  },
-  {
-   "ticker": "ARC1O",
-   "campo": "ai",
-   "repo": 0.7412,
-   "byma": 0.7022,
-   "dif": 0.039
-  },
-  {
-   "ticker": "ARC1O",
-   "campo": "vt",
-   "repo": 83.3499,
-   "byma": 83.3109,
-   "dif": 0.039
-  },
-  {
-   "ticker": "BACGO",
-   "campo": "ai",
-   "repo": 3.6889,
-   "byma": 3.6444,
-   "dif": 0.0445
-  },
-  {
-   "ticker": "BACGO",
-   "campo": "vt",
-   "repo": 103.6889,
-   "byma": 103.6444,
-   "dif": 0.0445
-  },
-  {
-   "ticker": "BACHO",
-   "campo": "ai",
-   "repo": 2.9111,
-   "byma": 2.8667,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "BACHO",
-   "campo": "vt",
-   "repo": 102.9111,
-   "byma": 102.8667,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "BVCRO",
-   "campo": "tir_pp",
-   "repo": 124.6382,
-   "byma": 115.5058,
-   "dif": 9.1324
-  },
-  {
-   "ticker": "BVCRO",
-   "campo": "ai",
-   "repo": 1.05,
-   "byma": 1.0111,
-   "dif": 0.0389
-  },
-  {
-   "ticker": "BVCRO",
-   "campo": "vt",
-   "repo": 101.05,
-   "byma": 101.0111,
-   "dif": 0.0389
-  },
-  {
-   "ticker": "CAC5O",
-   "campo": "tir_pp",
-   "repo": 10.7746,
-   "byma": 10.7063,
-   "dif": 0.0683
-  },
-  {
-   "ticker": "CAC5O",
-   "campo": "ai",
-   "repo": 1.3361,
-   "byma": 1.3104,
-   "dif": 0.0257
-  },
-  {
-   "ticker": "CAC5O",
-   "campo": "vt",
-   "repo": 51.3361,
-   "byma": 51.3104,
-   "dif": 0.0257
-  },
-  {
-   "ticker": "CP38O",
-   "campo": "par_pp",
-   "repo": 97.9809,
-   "byma": 98.045,
-   "dif": -0.0641
-  },
-  {
-   "ticker": "CP38O",
-   "campo": "ai",
-   "repo": 0.3628,
-   "byma": 0.2969,
-   "dif": 0.0659
-  },
-  {
-   "ticker": "CP38O",
-   "campo": "vt",
-   "repo": 100.3628,
-   "byma": 100.2969,
-   "dif": 0.0659
-  },
-  {
-   "ticker": "CP40O",
-   "campo": "tir_pp",
-   "repo": 8.328,
-   "byma": 10.4444,
-   "dif": -2.1164
-  },
-  {
-   "ticker": "CP40O",
-   "campo": "dm_anios",
-   "repo": 1.1014,
-   "byma": 1.0594,
-   "dif": 0.042
-  },
-  {
-   "ticker": "CP40O",
-   "campo": "par_pp",
-   "repo": 101.6783,
-   "byma": 99.371,
-   "dif": 2.3073
-  },
-  {
-   "ticker": "CP40O",
-   "campo": "ai",
-   "repo": 0.0,
-   "byma": 2.3222,
-   "dif": -2.3222
-  },
-  {
-   "ticker": "CP40O",
-   "campo": "vt",
-   "repo": 100.0,
-   "byma": 102.3222,
-   "dif": -2.3222
-  },
-  {
-   "ticker": "CP41O",
-   "campo": "ai",
-   "repo": 2.0444,
-   "byma": 2.0,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "CP41O",
-   "campo": "vt",
-   "repo": 102.0444,
-   "byma": 102.0,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "CS47O",
-   "campo": "ai",
-   "repo": 0.4667,
-   "byma": 0.4278,
-   "dif": 0.0389
-  },
-  {
-   "ticker": "CS47O",
-   "campo": "vt",
-   "repo": 100.4667,
-   "byma": 100.4278,
-   "dif": 0.0389
-  },
-  {
-   "ticker": "DNC5O",
-   "campo": "par_pp",
-   "repo": 100.1592,
-   "byma": 100.21,
-   "dif": -0.0508
-  },
-  {
-   "ticker": "DNC5O",
-   "campo": "ai",
-   "repo": 3.2722,
-   "byma": 3.2194,
-   "dif": 0.0528
-  },
-  {
-   "ticker": "DNC5O",
-   "campo": "vt",
-   "repo": 103.2722,
-   "byma": 103.2194,
-   "dif": 0.0528
-  },
-  {
-   "ticker": "DNC7O",
-   "campo": "ai",
-   "repo": 1.2188,
-   "byma": 1.1646,
-   "dif": 0.0541
-  },
-  {
-   "ticker": "DNC7O",
-   "campo": "vt",
-   "repo": 101.2188,
-   "byma": 101.1646,
-   "dif": 0.0542
-  },
-  {
-   "ticker": "DNCAO",
-   "campo": "ai",
-   "repo": 1.0819,
-   "byma": 1.0292,
-   "dif": 0.0527
-  },
-  {
-   "ticker": "DNCAO",
-   "campo": "vt",
-   "repo": 101.0819,
-   "byma": 101.0292,
-   "dif": 0.0527
-  },
-  {
-   "ticker": "DNCBO",
-   "campo": "tir_pp",
-   "repo": 19.8236,
-   "byma": 19.7712,
-   "dif": 0.0524
-  },
-  {
-   "ticker": "DNCBO",
-   "campo": "ai",
-   "repo": 3.25,
-   "byma": 3.2083,
-   "dif": 0.0417
-  },
-  {
-   "ticker": "DNCBO",
-   "campo": "vt",
-   "repo": 103.25,
-   "byma": 103.2083,
-   "dif": 0.0417
-  },
-  {
-   "ticker": "EAC3O",
-   "campo": "ai",
-   "repo": 3.9903,
-   "byma": 3.9431,
-   "dif": 0.0472
-  },
-  {
-   "ticker": "EAC3O",
-   "campo": "vt",
-   "repo": 103.9903,
-   "byma": 103.9431,
-   "dif": 0.0472
-  },
-  {
-   "ticker": "EAC4O",
-   "campo": "ai",
-   "repo": 4.6854,
-   "byma": 4.6312,
-   "dif": 0.0542
-  },
-  {
-   "ticker": "EAC4O",
-   "campo": "vt",
-   "repo": 104.6854,
-   "byma": 104.6312,
-   "dif": 0.0542
-  },
-  {
-   "ticker": "GN49O",
-   "campo": "ai",
-   "repo": 0.1507,
-   "byma": 0.1076,
-   "dif": 0.0431
-  },
-  {
-   "ticker": "GN49O",
-   "campo": "vt",
-   "repo": 100.1507,
-   "byma": 100.1076,
-   "dif": 0.0431
-  },
-  {
-   "ticker": "HJCIO",
-   "campo": "ai",
-   "repo": 0.25,
-   "byma": 0.2083,
-   "dif": 0.0417
-  },
-  {
-   "ticker": "HJCIO",
-   "campo": "vt",
-   "repo": 100.25,
-   "byma": 100.2083,
-   "dif": 0.0417
-  },
-  {
-   "ticker": "HJCJO",
-   "campo": "ai",
-   "repo": 3.1639,
-   "byma": 3.1167,
-   "dif": 0.0472
-  },
-  {
-   "ticker": "HJCJO",
-   "campo": "vt",
-   "repo": 103.1639,
-   "byma": 103.1167,
-   "dif": 0.0472
-  },
-  {
-   "ticker": "IRCFO",
-   "campo": "ai",
-   "repo": 1.928,
-   "byma": 1.9049,
-   "dif": 0.0231
-  },
-  {
-   "ticker": "IRCFO",
-   "campo": "vt",
-   "repo": 49.428,
-   "byma": 49.4049,
-   "dif": 0.0231
-  },
-  {
-   "ticker": "IRCNO",
-   "campo": "ai",
-   "repo": 2.1722,
-   "byma": 2.1403,
-   "dif": 0.0319
-  },
-  {
-   "ticker": "IRCNO",
-   "campo": "vt",
-   "repo": 102.1722,
-   "byma": 102.1403,
-   "dif": 0.0319
-  },
-  {
-   "ticker": "IRCOO",
-   "campo": "ai",
-   "repo": 2.7389,
-   "byma": 2.6986,
-   "dif": 0.0403
-  },
-  {
-   "ticker": "IRCOO",
-   "campo": "vt",
-   "repo": 102.7389,
-   "byma": 102.6986,
-   "dif": 0.0403
-  },
-  {
-   "ticker": "IRCPO",
-   "campo": "ai",
-   "repo": 1.5333,
-   "byma": 1.4889,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "IRCPO",
-   "campo": "vt",
-   "repo": 101.5333,
-   "byma": 101.4889,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "LOC5O",
-   "campo": "ai",
-   "repo": 3.0,
-   "byma": 2.9556,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "LOC5O",
-   "campo": "vt",
-   "repo": 103.0,
-   "byma": 102.9556,
-   "dif": 0.0444
-  },
-  {
-   "ticker": "LOC6O",
-   "campo": "ai",
-   "repo": 2.4556,
-   "byma": 2.4194,
-   "dif": 0.0362
-  },
-  {
-   "ticker": "LOC6O",
-   "campo": "vt",
-   "repo": 102.4556,
-   "byma": 102.4194,
-   "dif": 0.0362
+   "repo": 100.7625,
+   "byma": 100.7521,
+   "dif": 0.0104
   }
  ],
- "estado": "alerta",
- "alerta_enviada": "2026-12-07"
+ "estado": "ok",
+ "alerta_enviada": null
 }
