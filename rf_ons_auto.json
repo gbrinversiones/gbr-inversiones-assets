@@ -4278,8 +4278,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 4,
    "emisor": "YPF ENERGIA ELECTRICA S.A.",
    "clase": "Clase XXIV"
   },
@@ -4295,14 +4295,11 @@
   },
   "LMS7O": {
    "motivos": [
-    "cita_pagos no figura textualmente en el aviso",
-    "las amortizaciones suman 0.0 y no 100",
-    "las amortizaciones futuras del aviso no coinciden con las de BYMA",
-    "saldo residual de BYMA 66.68 distinto del que surge del aviso 100.0"
+    "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-06",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 4,
    "emisor": "ALUMINIO ARGENTINO S.A.I.C",
    "clase": "Serie VII"
   },
@@ -4331,8 +4328,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-17",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 2,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 3,
    "emisor": "FUTUROS Y OPCIONES.COM S.A.",
    "clase": "Clase A - Serie IV"
   },
@@ -4374,8 +4371,8 @@
     "tasa no fija (aviso: fija, BYMA: Cupon Cero): el motor no la proyecta"
    ],
    "desde": "2026-11-18",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 2,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 3,
    "emisor": "PAMPA ENERGIA S.A.",
    "clase": "Clase XXIII"
   },
@@ -4384,8 +4381,8 @@
     "no se encontro un Aviso de Resultados en la CNV que mencione el vencimiento"
    ],
    "desde": "2026-11-18",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 2,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 3,
    "emisor": "EDESA S.A.",
    "clase": "Clase IV"
   },
@@ -4404,11 +4401,11 @@
     "tasa no fija (aviso: fija, BYMA: Cupon Cero): el motor no la proyecta"
    ],
    "desde": "2026-11-30",
-   "ultimo_intento": "2026-11-30",
-   "intentos": 1,
+   "ultimo_intento": "2026-12-09",
+   "intentos": 2,
    "emisor": "PETROQUIMICA COMODORO RIVADAVIA S.A.",
    "clase": "Clase O"
   }
  },
- "actualizado": "2026-12-09T13:47:56.071941+00:00"
+ "actualizado": "2026-12-10T13:58:40.452579+00:00"
 }
