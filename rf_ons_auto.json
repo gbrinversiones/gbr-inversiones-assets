@@ -4361,8 +4361,8 @@
     "las fechas de cupon futuras del aviso no coinciden con las de BYMA (solo aviso: ['2027-03-01', '2027-08-31', '2028-03-01'], solo BYMA: ['2027-02-28', '2027-08-28', '2028-02-28'])"
    ],
    "desde": "2026-11-17",
-   "ultimo_intento": "2026-12-03",
-   "intentos": 3,
+   "ultimo_intento": "2026-12-10",
+   "intentos": 4,
    "emisor": "BANCO DE GALICIA Y BUENOS AIRES S.A.",
    "clase": "Clase XXXIV"
   },
@@ -4405,7 +4405,17 @@
    "intentos": 2,
    "emisor": "PETROQUIMICA COMODORO RIVADAVIA S.A.",
    "clase": "Clase O"
+  },
+  "ZPC2O": {
+   "motivos": [
+    "cita_tasa no figura textualmente en el aviso"
+   ],
+   "desde": "2026-12-10",
+   "ultimo_intento": "2026-12-10",
+   "intentos": 1,
+   "emisor": "PLAZA LOGISTICA S.R.L.",
+   "clase": "Clase II"
   }
  },
- "actualizado": "2026-12-10T13:58:40.452579+00:00"
+ "actualizado": "2026-12-11T13:47:17.762282+00:00"
 }
