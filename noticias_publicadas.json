@@ -1,46 +1,4 @@
 {
- "2026-12-02": [
-  {
-   "titulo": "El riesgo país perforó los 1.000 puntos pero una presión externa complica a los bonos argentinos",
-   "link": "https://www.infobae.com/economia/2026/12/02/el-riesgo-pais-perforo-los-1000-puntos-pero-una-presion-externa-complica-a-los-bonos-argentinos/"
-  },
-  {
-   "titulo": "El BCRA salió a evitar un nuevo apretón de liquidez y la city se pregunta qué pasará con las tasas en diciembre",
-   "link": "https://www.ambito.com/finanzas/el-bcra-salio-evitar-un-nuevo-apreton-liquidez-y-la-city-se-pregunta-que-pasara-las-tasas-diciembre-n6351328"
-  },
-  {
-   "titulo": "Las bolsas Europeas avanzan, pero Wall Street anticipa una rueda en baja para el Nasdaq",
-   "link": "https://www.ambito.com/finanzas/las-bolsas-europeas-avanzan-pero-wall-street-anticipa-una-rueda-baja-el-nasdaq-n6351558"
-  },
-  {
-   "titulo": "Adiós Warren Buffett: qué implica paera Wall Street perder a su último gran inversor de la vieja escuela",
-   "link": "https://www.cronista.com/infotechnology/adios-warren-buffett-que-implica-paera-wall-street-perder-a-su-ultimo-gran-inversor-de-la-vieja-escuela/"
-  },
-  {
-   "titulo": "Estrategia con el dólar financiero: las políticas alternativas del BCRA que el mercado trata de entender",
-   "link": "https://www.cronista.com/finanzas-mercados/estrategia-con-el-dolar-financiero-las-politicas-alternativas-del-bcra-que-el-mercado-trata-de-entender/"
-  },
-  {
-   "titulo": "A cuánto puede subir el dólar en diciembre sin que intervenga el Gobierno, según la nueva banda cambiaria",
-   "link": "https://www.infobae.com/economia/2026/12/02/a-cuanto-puede-subir-el-dolar-en-diciembre-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/"
-  },
-  {
-   "titulo": "Mercado Pago obtuvo la licencia del BCRA y se prepara para operar como banco: qué deben saber los usuarios",
-   "link": "https://www.infobae.com/economia/2026/12/01/mercado-pago-obtuvo-la-licencia-del-bcra-y-se-prepara-para-operar-como-banco-digital-que-deben-saber-los-usuarios/"
-  },
-  {
-   "titulo": "El próximo gran negocio de YPF: tras lanzar Argentina LNG, ya negocia venderle energía a los data centers que podrían llegar al país",
-   "link": "https://www.infobae.com/economia/2026/12/02/el-proximo-gran-negocio-de-ypf-tras-lanzar-argentina-lng-ya-negocia-venderle-energia-a-los-data-centers-que-podrian-llegar-al-pais/"
-  },
-  {
-   "titulo": "Horacio Marín: “YPF va a ganar cuatro veces más y el año que viene vamos a pagar USD 2.000 millones de impuestos”",
-   "link": "https://www.infobae.com/economia/2026/12/02/horacio-marin-ypf-va-a-ganar-cuatro-veces-mas-y-el-ano-que-viene-vamos-a-pagar-usd-2000-millones-de-impuestos/"
-  },
-  {
-   "titulo": "YPF busca abrirle la puerta a los data centers: negocia con gigantes tecnológicos mientras espera el Super RIGI",
-   "link": "https://www.perfil.com/economia/ypf-busca-abrirle-la-puerta-a-los-data-centers-negocia-con-gigantes-tecnologicos-mientras-espera-el-super-rigi-aW9zG1p6knm7"
-  }
- ],
  "2026-12-03": [
   {
    "titulo": "El riesgo país vuelve a superar los 1.000 puntos y el dólar mayorista sube en el arranque de los mercados",
@@ -233,6 +191,48 @@
   {
    "titulo": "Pampa Energía construirá un data center para IA en la Patagonia: la inversión rondaría los USD 10.000 millones",
    "link": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/"
+  }
+ ],
+ "2026-12-14": [
+  {
+   "titulo": "Licitación clave: el Gobierno renovó más del 90% de los vencimientos de deuda e inyectó pesos al mercado",
+   "link": "https://www.infobae.com/economia/2026/12/11/licitacion-clave-el-gobierno-renovo-mas-del-90-los-vencimientos-de-deuda-e-inyecto-pesos-al-mercado/"
+  },
+  {
+   "titulo": "Expectativa por el apoyo de EEUU en medio del salto del riesgo país: Caputo se reunirá con Scott Bessent",
+   "link": "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/"
+  },
+  {
+   "titulo": "La Fed desafía a Trump y amenaza con poner fin a la euforia por la inteligencia artificial",
+   "link": "https://www.ambito.com/economia/la-fed-desafia-trump-y-amenaza-poner-fin-la-euforia-la-inteligencia-artificial-n6355434"
+  },
+  {
+   "titulo": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+   "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories"
+  },
+  {
+   "titulo": "La señal que llegó desde Estados Unidos y complica al Gobierno antes de las elecciones",
+   "link": "https://www.infobae.com/economia/2026/12/11/la-senal-que-llego-desde-estados-unidos-y-complica-al-gobierno-antes-de-las-elecciones/"
+  },
+  {
+   "titulo": "Qué pasó con la actividad económica en octubre tras la caída en recesión técnica del tercer trimestre",
+   "link": "https://www.infobae.com/economia/2026/12/14/que-paso-con-la-actividad-economica-en-octubre-tras-la-caida-en-recesion-tecnica-del-tercer-trimestre/"
+  },
+  {
+   "titulo": "El INDEC difunde mañana la inflación de noviembre, en medio del freno al consumo y la amenaza del dólar sobre los precios",
+   "link": "https://www.perfil.com/economia/el-indec-difunde-manana-la-inflacion-de-noviembre-en-medio-del-freno-al-consumo-y-la-amenaza-del-dolar-sobre-los-precios-arwav3F1l7sY"
+  },
+  {
+   "titulo": "El riesgo país vuelve a superar los 950 puntos ante una nueva baja de los bonos en dólares",
+   "link": "https://www.ambito.com/finanzas/el-riesgo-pais-vuelve-superar-los-950-puntos-una-nueva-baja-los-bonos-dolares-n6355590"
+  },
+  {
+   "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada: los principales cambios",
+   "link": "https://www.clarin.com/politica/gobierno-promulgo-ley-inviolabilidad-propiedad-privada-principales-cambios_0_essTtkKN7P.html"
+  },
+  {
+   "titulo": "YPF y Pampa Energía quieren convertir el sur del país en un polo de data centers de escala",
+   "link": "https://www.perfil.com/economia/ypf-y-pampa-energia-quieren-convertir-el-sur-del-pais-en-un-polo-de-data-centers-de-escala-aU0it9h4CwJs"
   }
  ]
 }
