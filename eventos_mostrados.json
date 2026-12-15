@@ -1,6 +1,7 @@
 {
  "mercado_hoy": {
   "dividendo:GOOGL:2026-12-07": "2026-12-09",
+  "dividendo:META:2026-12-14": "2026-12-15",
   "dividendo:MSFT:2026-11-19": "2026-11-24",
   "dividendo:NVDA:2026-12-02": "2026-12-03",
   "earnings:ADBE:2026-12-09": "2026-12-10",
@@ -49,10 +50,13 @@
   "noticia:https://www.lanacion.com.ar/economia/se-firma-el-historico-acuerdo-de-inversion-privada-argentina-lng-entre-ypf-y-dos-empresas-nid30112026": "2026-12-01",
   "noticia:https://www.lanacion.com.ar/economia/ypf-presento-un-nuevo-rigi-por-us11688-millones-para-producir-petroleo-en-vaca-muerta-nid24112026": "2026-11-24",
   "noticia:https://www.perfil.com/economia/argentina-lng-detras-de-los-discursos-las-expectativas-de-la-industria-los-contratos-y-el-particular-look-de-ypf-agfd21k50pa5": "2026-12-01",
+  "noticia:https://www.perfil.com/economia/estados-unidos-preve-financiar-con-hasta-us-3.500-millones-el-proyecto-de-ia-de-pampa-energia-en-neuquen-ar1fb6s5z9tf": "2026-12-15",
+  "noticia:https://www.perfil.com/economia/la-empresa-estadounidense-aes-vende-acciones-de-termoelectricas-a-pampa-energia-a1ni38s0c8tw": "2026-12-15",
   "noticia:https://www.perfil.com/economia/pampa-energia-incorporo-en-su-estrategia-de-inteligencia-artificial-a-microsoft-365-copilot-y-agentes-de-ia-a40-anwbl0k8moxj": "2026-11-26",
   "noticia:https://www.perfil.com/economia/pampa-energia-y-kaszek-preparan-un-data-center-de-ia-en-la-patagonia-que-demandaria-us-10.000-millones-ageam7t6yzn8": "2026-12-11",
   "noticia:https://www.perfil.com/economia/ypf-busca-abrirle-la-puerta-a-los-data-centers-negocia-con-gigantes-tecnologicos-mientras-espera-el-super-rigi-aw9zg1p6knm7": "2026-12-01",
   "noticia:https://www.perfil.com/economia/ypf-consiguio-un-prestamo-record-de-us-1.700-millones-de-12-bancos-internacionales-adfml9a76ppj": "2026-12-03",
+  "noticia:https://www.perfil.com/economia/ypf-presentara-al-rigi-un-proyecto-con-shell-en-vaca-muerta-por-us-23.000-millones-awd0f8x5bmdo": "2026-12-15",
   "noticia:https://www.perfil.com/economia/ypf-presento-el-pedido-para-ingresar-al-rigi-con-un-proyecto-de-vaca-muerta-por-us-11.688-millones-amgez7q4kubp": "2026-11-25",
   "noticia:https://www.perfil.com/economia/ypf-y-pampa-energia-quieren-convertir-el-sur-del-pais-en-un-polo-de-data-centers-de-escala-au0it9h4cwjs": "2026-12-14"
  },
