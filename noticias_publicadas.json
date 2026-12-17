@@ -1,42 +1,4 @@
 {
- "2026-12-09": [
-  {
-   "titulo": "El riesgo país cae de los 900 puntos básicos y los bonos ensayan una recuperación",
-   "link": "https://www.ambito.com/finanzas/el-riesgo-pais-cae-los-900-puntos-basicos-y-los-bonos-ensayan-una-recuperacion-n6353942"
-  },
-  {
-   "titulo": "Vencimientos, demanda de pesos y liquidez: los desafíos del Tesoro en la última licitación del año",
-   "link": "https://www.bloomberglinea.com/latinoamerica/argentina/vencimientos-demanda-de-pesos-y-liquidez-los-desafios-del-tesoro-en-la-ultima-licitacion-del-ano/"
-  },
-  {
-   "titulo": "La Fed y el Banco de Brasil deciden sobre sus tasas: cómo podría impactar en la Argentina",
-   "link": "https://www.ambito.com/economia/la-fed-y-el-banco-brasil-deciden-sus-tasas-como-podria-impactar-la-argentina-n6353927"
-  },
-  {
-   "titulo": "El Bitcoin se recupera y supera los u$s49.000 luego de las turbulencias por el miedo a la IA",
-   "link": "https://www.ambito.com/finanzas/el-bitcoin-se-recupera-y-supera-los-us49000-luego-las-turbulencias-el-miedo-la-ia-n6353879"
-  },
-  {
-   "titulo": "El oro perdió brillo y pone bajo presión las reservas del BCRA: qué hacen los inversores",
-   "link": "https://www.cronista.com/finanzas-mercados/el-oro-busca-recuperarse-pero-marca-fuerte-caida-en-el-ano-que-impacto-tiene-en-el-bcra-y-en-los-inversores/"
-  },
-  {
-   "titulo": "Reforma del BCRA: uno a uno, los cambios clave de la nueva Carta Orgánica que entra en vigencia hoy",
-   "link": "https://www.ambito.com/economia/reforma-del-bcra-que-cambios-clave-trae-la-nueva-carta-organica-que-entra-vigencia-hoy-n6353855"
-  },
-  {
-   "titulo": "Proveedores no financieros de crédito: el BCRA elevó el piso de inscripción y refuerza los controles sobre quienes prestan",
-   "link": "https://www.infobae.com/opinion/2026/12/09/proveedores-no-financieros-de-credito-el-bcra-elevo-el-piso-de-inscripcion-y-refuerza-los-controles-sobre-quienes-prestan/"
-  },
-  {
-   "titulo": "El oficialismo acelera en el Senado el acuerdo comercial con EEUU y busca aprobarlo antes de fin de año",
-   "link": "https://www.ambito.com/politica/el-oficialismo-acelera-el-senado-el-acuerdo-comercial-eeuu-y-busca-aprobarlo-antes-fin-ano-n6353589"
-  },
-  {
-   "titulo": "Las provincias podrían perder $600.000 millones por el cambio en el financiamiento de ARCA",
-   "link": "https://www.perfil.com/economia/las-provincias-podrian-perder-600.000-millones-por-el-cambio-en-el-financiamiento-de-arca-aviNX3h4fJbn"
-  }
- ],
  "2026-12-10": [
   {
    "titulo": "El Gobierno enfrenta la última licitación de deuda del año por más de $14 billones: qué le ofrece al mercado",
@@ -245,6 +207,52 @@
   {
    "titulo": "Una startup de EEUU es la elegida para construir y operar el data center de IA en la Patagonia que comandará Pampa Energía",
    "link": "https://www.infobae.com/economia/2026/12/16/una-startup-de-eeuu-es-la-elegida-para-construir-y-operar-el-data-center-de-ia-en-la-patagonia-que-comandara-pampa-energia/"
+  }
+ ],
+ "2026-12-17": [
+  {
+   "titulo": "Reapareció el “tío Scott” y el riesgo país cayó 7,5%. ¿Y ahora?",
+   "link": "https://www.cronista.com/finanzas-mercados/reaparecio-el-tio-scott-y-el-riesgo-pais-cayo-75-y-ahora/"
+  },
+  {
+   "titulo": "Los bonos argentinos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos básicos",
+   "link": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/"
+  },
+  {
+   "titulo": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories"
+  },
+  {
+   "titulo": "Chau, Nvidia: el mercado cambia de favoritos y Wall Street elige solo 5 acciones para 2027",
+   "link": "https://www.cronista.com/finanzas-mercados/chau-nvidia-el-mercado-cambia-de-favoritos-y-wall-street-elige-solo-5-acciones-para-2027/"
+  },
+  {
+   "titulo": "El Indec confirmó la recesión técnica: la economía se contrajo 1,6% en el tercer trimestre",
+   "link": "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/"
+  },
+  {
+   "titulo": "La reacción de Luis Caputo luego de que el Indec oficializara la recesión técnica de la economía: “Vinimos a gobernar bien”",
+   "link": "https://www.lanacion.com.ar/economia/la-reaccion-de-luis-caputo-luego-de-que-el-indec-oficializara-la-recesion-tecnica-del-primer-nid16122026/"
+  },
+  {
+   "titulo": "A cuánto puede subir el dólar en enero sin que intervenga el Gobierno, según la nueva banda cambiaria",
+   "link": "https://www.infobae.com/economia/2026/12/17/a-cuanto-puede-subir-el-dolar-en-enero-sin-que-intervenga-el-gobierno-segun-la-nueva-banda-cambiaria/"
+  },
+  {
+   "titulo": "Presupuesto 2027: dólar, inflación y universidades, los puntos clave del proyecto que tratará el Senado",
+   "link": "https://www.cronista.com/economia-politica/presupuesto-2027-dolar-inflacion-y-universidades-los-puntos-clave-del-proyecto-que-tratara-el-senado/"
+  },
+  {
+   "titulo": "Pampa Energía consiguió USD 1.585 millones de organismos multilaterales y bancos para hacer la mayor fábrica de urea de la región",
+   "link": "https://www.infobae.com/economia/2026/12/16/pampa-energia-consiguio-usd-1585-millones-de-organismos-multilaterales-y-bancos-para-hacer-la-mayor-fabrica-de-urea-de-la-region/"
+  },
+  {
+   "titulo": "Pampa Energía consiguió el segundo mayor crédito para un proyecto privado para industrializar Vaca Muerta",
+   "link": "https://www.perfil.com/economia/pampa-energia-consiguio-el-segundo-mayor-credito-para-un-proyecto-privado-para-industrializar-vaca-muerta-aAuUc9x0IpvG"
+  },
+  {
+   "titulo": "Los detalles del crédito millonario que consiguió Pampa Energía para construir la mayor planta de urea de la región",
+   "link": "https://www.lanacion.com.ar/economia/los-detalles-del-credito-millonario-que-consiguio-pampa-energia-para-construir-la-mayor-planta-de-nid16122026/"
   }
  ]
 }
