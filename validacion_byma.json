@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-21T22:01:30.981131+00:00",
- "fecha_datos_byma": "2026-12-18",
- "fecha_liquidacion": "2026-12-21",
+ "generado": "2026-12-22T13:57:59.005325+00:00",
+ "fecha_datos_byma": "2026-12-21",
+ "fecha_liquidacion": "2026-12-22",
  "tolerancias": {
   "tir_pp": 0.05,
   "dm_anios": 0.01,
@@ -12,34 +12,34 @@
  "comparados": 110,
  "sin_cronograma_confirmado": 235,
  "max_diferencias": {
-  "tir_pp": 0.0617,
-  "dm_anios": 0.0065,
-  "ai": 0.014,
-  "vt": 0.014,
-  "par_pp": 0.0137
+  "tir_pp": 0.0569,
+  "dm_anios": 0.0064,
+  "ai": 0.0142,
+  "vt": 0.0142,
+  "par_pp": 0.0143
  },
  "instrumentos_fuera_de_tolerancia": 2,
  "detalle_fuera": [
   {
    "ticker": "T641O",
    "campo": "tir_pp",
-   "repo": 2.7722,
-   "byma": 2.8339,
-   "dif": -0.0617
+   "repo": -5.9199,
+   "byma": -5.863,
+   "dif": -0.0569
   },
   {
    "ticker": "TTCDO",
    "campo": "ai",
-   "repo": 1.0167,
-   "byma": 1.0027,
-   "dif": 0.014
+   "repo": 1.0378,
+   "byma": 1.0236,
+   "dif": 0.0142
   },
   {
    "ticker": "TTCDO",
    "campo": "vt",
-   "repo": 101.0167,
-   "byma": 101.0027,
-   "dif": 0.014
+   "repo": 101.0378,
+   "byma": 101.0236,
+   "dif": 0.0142
   }
  ],
  "estado": "ok",
