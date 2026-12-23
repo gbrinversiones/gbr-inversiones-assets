@@ -1,58 +1,4 @@
 {
- "2026-12-15": [
-  {
-   "titulo": "SUBE EL DÓLAR Y RIESGO PAÍS RUMBO A LOS 1.000 PUNTOS: la nueva carta de Caputo para contener la presión cambiaria",
-   "link": "https://eleconomista.com.ar/economia/sube-dolar-riesgo-pais-rumbo-1000-puntos-nueva-carta-caputo-contener-presion-cambiaria-n100484"
-  },
-  {
-   "titulo": "El BCRA no compró dólares por tercera rueda consecutiva y canjeó bonos para despejar vencimientos",
-   "link": "https://www.cronista.com/finanzas-mercados/el-bcra-no-compro-dolares-por-tercera-rueda-consecutiva-y-canjeo-bonos-para-despejar-vencimientos/"
-  },
-  {
-   "titulo": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-   "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
-  },
-  {
-   "titulo": "Wall Street no logró levantar cabeza: las dudas sobre la IA y la Fed pusieron en jaque el rally navideño",
-   "link": "https://www.ambito.com/finanzas/las-bolsas-del-mundo-operan-disparidad-y-los-futuros-wall-street-anticipan-un-leve-repunte-n6355528"
-  },
-  {
-   "titulo": "El petróleo baja ligeramente ante la preocupación por el excedente de oferta",
-   "link": "https://www.ambito.com/uruguay/economia/el-petroleo-baja-ligeramente-la-preocupacion-el-excedente-oferta-n6355951"
-  },
-  {
-   "titulo": "El INDEC revela hoy la inflación de noviembre con expectativas de quebrar nuevamente el 2%",
-   "link": "https://www.perfil.com/economia/el-indec-revela-hoy-la-inflacion-de-noviembre-con-expectativas-de-quebrar-nuevamente-el-2-aWsKA3O8Cy7u"
-  },
-  {
-   "titulo": "Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año",
-   "link": "https://www.lanacion.com.ar/economia/inflacion-de-noviembre-cual-es-el-ipc-acumulado-y-que-proyectan-las-consultoras-para-este-ano-nid15122026/"
-  },
-  {
-   "titulo": "Reunión clave: Caputo tendrá un mano a mano con Scott Bessent y hay expectativa por el apoyo de EEUU al Gobierno",
-   "link": "https://www.infobae.com/economia/2026/12/15/reunion-clave-caputo-tendra-un-mano-a-mano-con-scott-bessent-y-hay-expectativa-por-el-apoyo-de-eeuu-al-gobierno/"
-  },
-  {
-   "titulo": "¿El mercado ve a Milei y a la oposición empatados? Qué descuentan los bonos",
-   "link": "https://www.cronista.com/finanzas-mercados/el-mercado-ve-a-milei-y-a-la-oposicion-empatados-que-descuentan-los-bonos/"
-  },
-  {
-   "titulo": "G20: Argentina y Estados Unidos firman un acuerdo que abarca desde Vaca Muerta hasta el 5G",
-   "link": "https://www.cronista.com/economia-politica/g20-argentina-y-estados-unidos-firmaron-un-acuerdo-que-abarca-desde-vaca-muerta-hasta-el-5g/"
-  },
-  {
-   "titulo": "Estados Unidos prevé financiar con hasta US$ 3.500 millones el proyecto de IA de Pampa Energía en Neuquén",
-   "link": "https://www.perfil.com/economia/estados-unidos-preve-financiar-con-hasta-us-3.500-millones-el-proyecto-de-ia-de-pampa-energia-en-neuquen-aR1fB6S5z9tF"
-  },
-  {
-   "titulo": "La empresa estadounidense AES reduce su presencia en Argentina y vende acciones de termoeléctricas a Pampa Energía",
-   "link": "https://www.perfil.com/economia/la-empresa-estadounidense-aes-vende-acciones-de-termoelectricas-a-pampa-energia-a1NI38s0c8TW"
-  },
-  {
-   "titulo": "Pampa Energía aumentó su participación en dos termoeléctricas que serán privatizadas a comienzos de 2027",
-   "link": "https://www.infobae.com/economia/2026/12/14/pampa-energia-aumento-su-participacion-en-dos-termoelectricas-que-seran-privatizadas-a-comienzos-de-2026/"
-  }
- ],
  "2026-12-16": [
   {
    "titulo": "El riesgo país cae y las acciones argentinas suben en Wall Street tras la renovación del swap con EEUU",
@@ -293,6 +239,60 @@
   {
    "titulo": "Sturzenegger defendió el acuerdo con Estados Unidos: “Es algo que no tiene ningún país del mundo”",
    "link": "https://www.cronista.com/economia-politica/sturzenegger-defendio-el-acuerdo-con-estados-unidos-es-algo-que-no-tiene-ningun-pais-del-mundo/"
+  }
+ ],
+ "2026-12-23": [
+  {
+   "titulo": "Caputo planea recomprar deuda: la City anticipa drástica caída del riesgo país, aunque con un atenuante",
+   "link": "https://www.cronista.com/finanzas-mercados/caputo-planea-recomprar-deuda-la-city-anticipa-drastica-caida-del-riesgo-pais-aunque-con-un-atenuante/"
+  },
+  {
+   "titulo": "La calculadora de Caputo: ¿está cubierto el vencimiento de enero?",
+   "link": "https://www.cronista.com/economia-politica/la-calculadora-de-caputo-esta-cubierto-el-vencimiento-de-enero/"
+  },
+  {
+   "titulo": "Elon Musk’s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn’t celebrating yet.",
+   "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories"
+  },
+  {
+   "titulo": "Paraguay prepara una emisión de bonos por u$s2.000 millones tras la crisis de Ueno Bank",
+   "link": "https://www.ambito.com/finanzas/paraguay-prepara-una-emision-bonos-us2000-millones-la-crisis-ueno-bank-n6358962"
+  },
+  {
+   "titulo": "El traspié del acuerdo con EEUU en el Congreso demora la llegada de 10.000 autos sin arancel: los modelos en carpeta",
+   "link": "https://www.infobae.com/economia/2026/12/22/el-traspie-del-acuerdo-con-eeuu-en-el-congreso-demora-la-llegada-de-10000-autos-sin-arancel-los-modelos-en-carpeta/"
+  },
+  {
+   "titulo": "Por disposición del BCRA, el dólar tendrá un nuevo techo en enero: cómo se actualizan las bandas cambiarias",
+   "link": "https://www.cronista.com/economia-politica/por-disposicion-del-bcra-el-dolar-tendra-un-nuevo-techo-en-enero-como-se-actualizan-las-bandas-cambiarias/"
+  },
+  {
+   "titulo": "Swap con China: la letra chica que el BCRA mantiene bajo llave",
+   "link": "https://www.cronista.com/finanzas-mercados/swap-con-china-la-letra-chica-que-el-bcra-mantiene-bajo-llave/"
+  },
+  {
+   "titulo": "Milei anunció un “muro” de USD 120.000 millones para evitar turbulencias con el dólar en 2027: los seis pilares que lo componen",
+   "link": "https://www.infobae.com/economia/2026/12/23/milei-anuncio-un-muro-de-usd-120000-millones-para-evitar-turbulencias-con-el-dolar-en-2027-los-seis-pilares-que-lo-componen/"
+  },
+  {
+   "titulo": "El Gobierno blindó su proyecto en Diputados y es ley el Presupuesto 2027",
+   "link": "https://www.ambito.com/politica/el-gobierno-busca-blindar-su-presupuesto-2027-diputados-necesita-que-no-haya-mas-cambios-n6358670"
+  },
+  {
+   "titulo": "Javier Milei explicó por qué su programa económico evitó \"una catástrofe muchísimo peor que la del 2001-2002\"",
+   "link": "https://www.ambito.com/economia/javier-milei-explico-que-su-programa-economico-evito-una-catastrofe-muchisimo-peor-que-la-del-2001-2002-n6358894"
+  },
+  {
+   "titulo": "El nuevo sector estrella de Vaca Muerta: YPF presentó un proyecto multimillonario al RIGI",
+   "link": "https://www.cronista.com/economia-politica/vaca-muerta-ypf-presento-otro-proyecto-multimillonario-al-rigi/"
+  },
+  {
+   "titulo": "YPF, Shell, Pluspetrol y la petrolera de Neuquen presentaron un RIGI por US$23.068 millones para Vaca Muerta",
+   "link": "https://www.lanacion.com.ar/economia/ypf-shell-pluspetrol-y-la-petrolera-de-neuquen-presentaron-un-rigi-por-us23068-millones-para-vaca-nid22122026/"
+  },
+  {
+   "titulo": "Vaca Muerta: YPF y Shell presentaron un RIGI por USD 23.000 millones para explotar petróleo no convencional",
+   "link": "https://www.infobae.com/economia/2026/12/22/vaca-muerta-ypf-y-shell-presentaron-un-rigi-por-usd-23000-millones-para-explotar-petroleo-no-convencional/"
   }
  ]
 }
