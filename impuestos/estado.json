@@ -1,0 +1,170 @@
+{
+ "fuentes": {
+  "ley-ganancias": {
+   "huella": "a770991c10a173670f3c575e4b8f4cca06d4ade0cb361bae7245b86104e1ba2f",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "dr-ganancias": {
+   "huella": "ba1d27469d9dfdcab23e07eec03f01ac78f60baf404dbd7215741e9535372eca",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-on": {
+   "huella": "e12ab606715383bcfa69df266a752325373abe84423d4868af889f74b1d4167d",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-fci": {
+   "huella": "208c502620b604e888d8331865d727df3927bb3edb50a48158d939f08580e4f3",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27430": {
+   "huella": "4ad68c87ec9e27e14c999fe6774bf62447869ac07693a469126d0c3f7f355108",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27541": {
+   "huella": "cd5312151d72d39f23fe52f00e6c0a1a6ee04fde6e9f60356d46b56f2f858e89",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27638": {
+   "huella": "b0ad10c5ae1378533e43eb432f72edd36d0bfc7a19f2cc421b8b73275ca41f56",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27743": {
+   "huella": "d1eae05e1dc2ce28c5ba47a80f8f986cd823f7d55c57d157402029634c3480bc",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27799": {
+   "huella": "8d3bf2851404d1b414f5771f57899f33bf66e53e0773e0ed01ed5b7cbd22e53c",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27802": {
+   "huella": "c14d92f030fd91c0c9c7008d33dbe7709f65e45179e8c0b10f1e0102627e9807",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-27826": {
+   "huella": "d4901f013139133a5b43dbe2d79462271336c158f14f9f64592f9b9802c6bc10",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "decreto-406-2026": {
+   "huella": "e6ee7d35a3aafd02c703a46bc6a8e8f07dd60489000bb3f599d50a516a42be4f",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "ley-bienes-personales": {
+   "huella": "f1b8eae3879eb0d1d3ece756219b117971cbd6787242411d44a8f6220ecb9dd4",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "dr-bienes-personales": {
+   "huella": "1ddba3c51d3b232025ad3db969ca83bcf0595c5ab42c567167aba79bf59b255e",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "dictamen-3-2024": {
+   "huella": "af5f24a753930fa9f237f6571f5081f0e81dcddfc3fe1a6387ea815b8a10795d",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-bp-alicuotas": {
+   "huella": "630018faa0c62a530faf63a2e9289b9ebba78d0fc74310ef8218445a75476b89",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-bp-que-es": {
+   "huella": "1246a187983f48a8904a1411931a6d8308ab72d23e910b99224d01f5375ba559",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-bp-exentos": {
+   "huella": "c521c9d11ec2401bd06d90bd66bf13477b0f0618d7bcfcf9a42d4bf47edd1c43",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-bp-alcanzados": {
+   "huella": "6cac8aca385ccd536a5a30aca3948c8e7fe8125dee57b53a1e94c5b0ee955f12",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-cedular-alcance": {
+   "huella": "6fcc58ca67b991257188767a559e980cb0c346b3296f0e53fb83b1d49c518754",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-cedular-determinacion": {
+   "huella": "e626967c4de831c4be16c2c0858fd4940413f0b353d176fa248188722a9ea062",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-cripto": {
+   "huella": "26ce87313cc21360be148a57ea13c823f9e0976d2752fae44a75bc66ca0f47d8",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-deducciones-2026": {
+   "huella": "ae20b1233a7961fde494814fdd6aec228164b1b9e54fa9a5f2c38c093dd6d1eb",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-escala-2026": {
+   "huella": "371059ad3f2a93d6af7004518302f35e44a009e10909352e96e631d0d2321e14",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "arca-vencimientos": {
+   "huella": "64e300b2b1eebeb566a6bbf0c125d503118147f43af93171f75b16524020eca8",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "rg-4298": {
+   "huella": "9c7aad8c17d6fd4e2c7edadf87fd4c98c0cfeccb21ee1f43a7d7e0e9de5ab79c",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  },
+  "rg-4056": {
+   "huella": "c87b2ce2c1f276cf8bb2c1bc510b93ac0f46d17bc34f8e9838bb2e6e7a79345e",
+   "revisada": "2026-12-29",
+   "cambio": null,
+   "estado": "ok"
+  }
+ },
+ "boletin": {
+  "hasta": "2026-01-30",
+  "pendientes": []
+ }
+}
