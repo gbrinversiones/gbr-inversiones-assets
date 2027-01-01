@@ -1,10 +1,10 @@
 {
- "generado": "2027-01-01T14:03:46.817607+00:00",
+ "generado": "2027-01-01T14:06:11.842301+00:00",
  "archivos": {
   "mercado_hoy": {
    "tipo": "diario",
-   "generado": "2027-01-01T01:27:24.333548+00:00",
-   "edad_min": 92.6,
+   "generado": "2027-01-01T14:05:49.494210+00:00",
+   "edad_min": 0.0,
    "umbral_min": 1800,
    "estado": "ok"
   },
@@ -38,29 +38,29 @@
   },
   "bopreal": {
    "tipo": "diario",
-   "generado": "2027-01-01T01:24:53.476079+00:00",
-   "edad_min": 95.1,
+   "generado": "2027-01-01T14:03:47.335851+00:00",
+   "edad_min": 0.0,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "tasa_variable": {
    "tipo": "diario",
-   "generado": "2027-01-01T01:24:56.464857+00:00",
-   "edad_min": 95.1,
+   "generado": "2027-01-01T14:03:48.996408+00:00",
+   "edad_min": 0.0,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "cronograma": {
    "tipo": "diario",
-   "generado": "2027-01-01T01:27:41.706605+00:00",
-   "edad_min": 92.3,
+   "generado": "2027-01-01T14:06:07.150936+00:00",
+   "edad_min": 0.0,
    "umbral_min": 1800,
    "estado": "ok"
   },
   "calendario": {
    "tipo": "diario",
-   "generado": "2027-01-01T01:27:43.320826+00:00",
-   "edad_min": 92.3,
+   "generado": "2027-01-01T14:06:08.391833+00:00",
+   "edad_min": 0.0,
    "umbral_min": 1800,
    "estado": "ok"
   },
@@ -123,22 +123,22 @@
   "impuestos/panel": {
    "tipo": "semanal",
    "generado": "2026-12-29T14:17:47+00:00",
-   "edad_min": 4306.0,
+   "edad_min": 4308.4,
    "umbral_min": 12960,
    "estado": "ok"
   },
   "sp500": {
    "tipo": "serie",
    "generado": "2027-01-01T14:03:38.698690+00:00",
-   "edad_min": 0.1,
+   "edad_min": 2.6,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-12-31"
   },
   "merval_usd": {
    "tipo": "serie",
-   "generado": "2027-01-01T01:27:29.564634+00:00",
-   "edad_min": 756.3,
+   "generado": "2027-01-01T14:05:53.370584+00:00",
+   "edad_min": 0.3,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2027-01-01"
@@ -146,7 +146,7 @@
   "riesgo_pais": {
    "tipo": "serie",
    "generado": "2027-01-01T14:03:42.639935+00:00",
-   "edad_min": 0.1,
+   "edad_min": 2.5,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2027-01-01"
@@ -154,15 +154,15 @@
   "reservas_bcra": {
    "tipo": "serie",
    "generado": "2027-01-01T14:03:41.050764+00:00",
-   "edad_min": 0.1,
+   "edad_min": 2.5,
    "umbral_min": 7200,
    "estado": "ok",
    "ultimo_dato": "2026-12-28"
   },
   "series_ars": {
    "tipo": "serie",
-   "generado": "2027-01-01T01:27:44.764803+00:00",
-   "edad_min": 756.0,
+   "generado": "2027-01-01T14:06:09.520696+00:00",
+   "edad_min": 0.0,
    "umbral_min": 7200,
    "estado": "ok"
   }
@@ -183,7 +183,5 @@
    "YMC1O"
   ]
  },
- "nuevos_sin_operar": [
-  "BY34O"
- ]
+ "nuevos_sin_operar": []
 }
